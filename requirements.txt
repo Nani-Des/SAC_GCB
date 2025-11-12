@@ -1,0 +1,13 @@
+# Minimal CPU-only setup; see README for GPU instructions.
+androguard==3.4.0.dev2
+networkx==3.2.1
+tqdm==4.66.4
+scikit-learn==1.4.2
+torch==2.4.0; platform_system == "Linux" and platform_machine != "arm64"
+torch==2.4.0; platform_system == "Darwin" and platform_machine == "arm64"
+torch-geometric==2.6.1
+pyg-lib==0.4.0
+torch-scatter==2.1.2
+torch-sparse==0.6.18
+torch-cluster==1.6.3
+torch-spline-conv==1.2.2
